@@ -216,6 +216,3 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
-=======
-__pycache__
->>>>>>> 31eb2f8 (inital Djnago project and added mysite app with home page)
